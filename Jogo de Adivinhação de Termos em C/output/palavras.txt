@@ -1,0 +1,14 @@
+printf
+elseif
+return
+arrays
+double
+switch
+matriz
+fwrite
+fscanf
+fclose
+string
+extern
+sizeof
+signed
