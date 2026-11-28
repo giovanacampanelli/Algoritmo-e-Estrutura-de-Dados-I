@@ -243,6 +243,7 @@ int display_new_game_screen(void) {
     printf("                 %sNOVO JOGO%s\n\n", BOLD);
     printf("       Descubra a palavra secreta!\n\n");
     printf("       - A palavra possui %d letras.\n", WORD_LENGTH);
+    printf("       - Comandos usados na linguagem C.\n");
     printf("       - Voce tem %d tentativas.\n", MAX_ATTEMPTS);
     printf("       - Verde: letra na posicao correta.\n");
     printf("       - Amarelo: letra existe em outra posicao.\n");
@@ -302,6 +303,7 @@ void display_how_to_play(void) {
    printf("💡 %sDicas:%s\n", BOLD, RESET);
    printf("   • Todas as palavras têm 6 letras\n");
    printf("   • Apenas palavras cadastradas no arquivo palavras.txt são aceitas\n");
+   printf("   • Comandos usados na linguagem C\n");
    printf("   • Letras podem aparecer múltiplas vezes\n");
    printf("   • Use o feedback para guiar sua próxima tentativa\n\n");
    
@@ -498,6 +500,7 @@ void salvar_resultado_json(const char* palavra, int tentativas, Difficulty modo)
         fprintf(file, "{\"palavra\": \"%s\", \"tentativas\": %d, \"modo\": \"%s\"}\n", 
                palavra, tentativas, mode_names[modo]);
         
+
         // Fecha o arquivo para garantir que os dados sejam salvos
         fclose(file);
     }
